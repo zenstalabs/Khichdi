@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Khichdi",
+    "slug": "khichdi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#EECC60"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.khichdi.app"
+    },
+    "android": {
+      "package": "com.khichdi.app"
+    }
+  }
+}
+
